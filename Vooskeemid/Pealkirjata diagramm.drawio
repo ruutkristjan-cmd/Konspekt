@@ -1,0 +1,66 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Leht-1" id="DT2b6hGOe3VIGTLNE_Qw">
+    <mxGraphModel dx="1090" dy="1219" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="470" as="sourcePoint" />
+            <mxPoint x="190" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-37" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QoDzTFOIktzzTuNmsB_c-16" target="QoDzTFOIktzzTuNmsB_c-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-16" value="Munad pannil 4 min" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="122.5" y="510" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-17" value="Munad peale, Või ja ülejäänud munad külmkappi" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="85" y="410" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QoDzTFOIktzzTuNmsB_c-18" target="QoDzTFOIktzzTuNmsB_c-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-18" value="Külmkapp lahti munad, jogurt, Või" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="170" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QoDzTFOIktzzTuNmsB_c-20" target="QoDzTFOIktzzTuNmsB_c-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-20" value="Pann soojaks või peale" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="280" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-39" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QoDzTFOIktzzTuNmsB_c-21" target="QoDzTFOIktzzTuNmsB_c-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-21" value="Võtan banaani, taldriku, noa, kahvli ning hakkan sööma" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="730" width="185" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" target="QoDzTFOIktzzTuNmsB_c-18">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="130" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QoDzTFOIktzzTuNmsB_c-34" target="QoDzTFOIktzzTuNmsB_c-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-34" value="Ahju&amp;nbsp;indikatsioon välja ja&amp;nbsp;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="122.5" y="630" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-43" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QoDzTFOIktzzTuNmsB_c-38" target="QoDzTFOIktzzTuNmsB_c-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-38" value="Panen topsi ja banaani koore prügikasti niing pesen taldriku" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="27.5" y="830" width="310" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-40" value="Lõpp" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="123" y="920" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="QoDzTFOIktzzTuNmsB_c-44" value="Algus" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="50" width="120" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
